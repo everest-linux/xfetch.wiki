@@ -1,5 +1,3 @@
-# CPU USAGE
-
 CPU usage is a very useful thing to know. It gives a quick indication on how well your system is working.
 
 **Adding CPU usage**
